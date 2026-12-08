@@ -52,8 +52,8 @@
 
 #
 
-<div data-importer="stats" align="center">
-  <img src="https://raw.githubusercontent.com/dudabonan/dudabonan/stats-output/stats.svg?hide_title=true&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=aura&locale=en&hide_border=true&order=1" height="150" alt="stats graph" /> <br>
+<div data-importer="stats" align="center" flex>
+  <img src="https://raw.githubusercontent.com/dudabonan/dudabonan/stats-output/stats.svg?hide_title=true&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=aura&locale=en&hide_border=true&order=1" height="150" alt="stats graph" />
   <img src="https://raw.githubusercontent.com/dudabonan/dudabonan/languages-output/languages.svg?locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=aura&hide_border=true&order=2" height="150" alt="languages graph" /> <br>
 </div>
 
